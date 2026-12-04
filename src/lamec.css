@@ -9295,8 +9295,17 @@ textarea.lamec-field{resize:vertical}
 /* ===== Accordéon d'expertises (section « Le cabinet ») ===== */
 .fs-section{background:#042224;color:#fff;padding:100px 24px;font-family:"Inter Tight","Inter",-apple-system,"Segoe UI",Roboto,sans-serif;overflow:hidden}
 .fs-container{max-width:1320px;margin:0 auto}
-.fs-title{font-size:clamp(2.4rem,4.5vw,4rem);font-weight:600;text-align:center;color:#fff;margin:0 0 1.25rem;letter-spacing:-.02em;line-height:1.1}
-.fs-intro{max-width:44rem;margin:0 auto 60px;text-align:center;color:#a1a1a1;font-size:1.05rem;line-height:1.6}
+.fs-top{display:flex;align-items:center;justify-content:space-between;gap:2.5rem;margin-bottom:60px}
+.fs-top-copy{flex:1;min-width:0;max-width:48rem}
+.fs-oec-wrap{display:flex;justify-content:flex-end;align-items:center;flex-shrink:0}
+.fs-oec-badge{display:inline-flex;align-items:center;justify-content:center}
+.fs-oec-badge img{display:block;height:clamp(112px,11.5vw,152px);width:auto;object-fit:contain}
+.footer-oec-wrap{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.footer-oec-badge{display:inline-flex;align-items:center;justify-content:center;flex-shrink:0}
+.footer-oec-badge img{display:block;height:54px;width:auto;object-fit:contain}
+.fs-title{font-family:"Inter Tight","Inter",-apple-system,"Segoe UI",Roboto,sans-serif;font-size:clamp(2.35rem,4.3vw,3.85rem);font-weight:600;text-align:left;color:#f4efe6;margin:0 0 1rem;letter-spacing:-.02em;line-height:1.08}
+.fs-title em{font-style:normal;font-weight:600;background:linear-gradient(135deg,#e6d1ab 0%,#c5a879 55%,#b08b62 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+.fs-intro{max-width:42rem;margin:0;text-align:left;color:#9ba8a5;font-family:"Inter Tight","Inter",-apple-system,"Segoe UI",Roboto,sans-serif;font-size:1.05rem;font-weight:400;line-height:1.6}
 .fs-list{display:flex;flex-direction:column;border-top:1px solid #ffffff1f}
 .fs-item{border-bottom:1px solid #ffffff1f;cursor:pointer;transition:background-color .3s ease;padding:34px 10px}
 .fs-item:hover{background-color:#ffffff06}
@@ -9328,8 +9337,8 @@ textarea.lamec-field{resize:vertical}
 .fs-item.is-open .fs-toggle{border-color:#b3f8a366;background:#b3f8a314}
 @keyframes fsImg{from{opacity:0;transform:translateX(-15px) scale(.95)}to{opacity:1;transform:none}}
 @keyframes fsText{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
-@media (max-width:991px){.fs-header{flex-wrap:wrap;gap:20px}.fs-preview{flex:1 1 100%;order:2}.fs-num,.fs-toggle-col{order:1}.fs-cats{order:3;max-width:100%;margin-left:56px}}
-@media (max-width:600px){.fs-section{padding:60px 16px}.fs-pair{flex-direction:column}.fs-img-wrap{width:90px;height:60px}.fs-cats{margin-left:0;min-width:0}.fs-preview{flex-direction:column;align-items:flex-start}}
+@media (max-width:991px){.fs-top{flex-direction:column;align-items:flex-start;gap:1.75rem;margin-bottom:44px}.fs-oec-wrap{justify-content:flex-start}.fs-header{flex-wrap:wrap;gap:20px}.fs-preview{flex:1 1 100%;order:2}.fs-num,.fs-toggle-col{order:1}.fs-cats{order:3;max-width:100%;margin-left:56px}}
+@media (max-width:600px){.fs-section{padding:60px 16px}.fs-oec-badge img{height:98px}.fs-pair{flex-direction:column}.fs-img-wrap{width:90px;height:60px}.fs-cats{margin-left:0;min-width:0}.fs-preview{flex-direction:column;align-items:flex-start}}
 @media (prefers-reduced-motion:reduce){.fs-item.is-open .fs-pair,.fs-item.is-open .fs-desc,.fs-item.is-open .fs-cats{animation:none}}
 
 /* ===== Carte Direction : assortie au hero / accordéon (teal sombre + accent vert) ===== */

@@ -9,6 +9,7 @@ import CookieBanner from './components/CookieBanner';
 import MobileCallBar from './components/MobileCallBar';
 import { track, captureAttribution, initClickTracking } from './lib/tracking';
 import { submitLead } from './lib/lead';
+import { COMPANY } from './lib/company';
 
 // Format number in Moroccan Dirhams
 const formatDH = (n: number) => {
@@ -455,11 +456,29 @@ export default function App() {
           {/* Section: Le Cabinet */}
           <section className="fs-section" id="cabinet">
             <div className="fs-container">
-              <h2 className="fs-title">Un cabinet agréé par l’Ordre</h2>
-              <p className="fs-intro">
-                LAMEC vous accompagne sur l’ensemble de vos besoins comptables, fiscaux et sociaux, avec la rigueur d’un cabinet
-                inscrit au Tableau de l’Ordre.
-              </p>
+              <div className="fs-top">
+                <div className="fs-top-copy">
+                  <h2 className="fs-title">
+                    Cabinet inscrit <em>à l’Ordre</em>
+                  </h2>
+                  <p className="fs-intro">
+                    LAMEC est un cabinet d’expertise comptable, d’audit et de conseil à Casablanca, inscrit à l’Ordre des
+                    Experts-Comptables au Maroc.
+                  </p>
+                </div>
+                <div className="fs-oec-wrap">
+                  <div className="fs-oec-badge">
+                    <img
+                      src="/assets/aistudio/image_dbbed9bd.png"
+                      alt="Ordre des Experts-Comptables du Maroc (OEC)"
+                      width={1772}
+                      height={1181}
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  </div>
+                </div>
+              </div>
               <div className="fs-list">
                 {[
                   {
@@ -1559,10 +1578,38 @@ export default function App() {
                   </div>
                   <p className="footer-cpyright-text">
                     ⓒ2026 La Maison de l’Expertise Comptable SARL (LAMEC) | Tous droits réservés
+                    {[
+                      COMPANY.rc && `RC : ${COMPANY.rc}`,
+                      COMPANY.ice && `ICE : ${COMPANY.ice}`,
+                      COMPANY.if && `IF : ${COMPANY.if}`,
+                    ]
+                      .filter(Boolean)
+                      .join(' – ') && (
+                      <>
+                        <br />
+                        {[
+                          COMPANY.rc && `RC : ${COMPANY.rc}`,
+                          COMPANY.ice && `ICE : ${COMPANY.ice}`,
+                          COMPANY.if && `IF : ${COMPANY.if}`,
+                        ]
+                          .filter(Boolean)
+                          .join(' – ')}
+                      </>
+                    )}
                   </p>
-                  <div className="footer-copyright-wrap">
+                  <div className="footer-copyright-wrap footer-oec-wrap">
+                    <div className="footer-oec-badge">
+                      <img
+                        src="/assets/aistudio/image_dbbed9bd.png"
+                        alt="Ordre des Experts-Comptables du Maroc (OEC)"
+                        width={1772}
+                        height={1181}
+                        loading="lazy"
+                        decoding="async"
+                      />
+                    </div>
                     <p className="footer-cpyright-text">
-                      Direction agréée par l’Ordre – dossiers supervisés par Khalid LAMHAOUAR, Expert-Comptable Associé, CPA,
+                      Cabinet inscrit à l’Ordre – dossiers supervisés par Khalid LAMHAOUAR, Expert-Comptable Associé, CPA,
                       IFRS Certified, inscrit au Tableau du Conseil de l’Ordre des Experts-Comptables du Maroc.
                     </p>
                   </div>
