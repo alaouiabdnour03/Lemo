@@ -9,7 +9,6 @@ import CookieBanner from './components/CookieBanner';
 import MobileCallBar from './components/MobileCallBar';
 import { track, captureAttribution, initClickTracking } from './lib/tracking';
 import { submitLead } from './lib/lead';
-import { COMPANY } from './lib/company';
 
 // Format number in Moroccan Dirhams
 const formatDH = (n: number) => {
@@ -1578,24 +1577,6 @@ export default function App() {
                   </div>
                   <p className="footer-cpyright-text">
                     ⓒ2026 La Maison de l’Expertise Comptable SARL (LAMEC) | Tous droits réservés
-                    {[
-                      COMPANY.rc && `RC : ${COMPANY.rc}`,
-                      COMPANY.ice && `ICE : ${COMPANY.ice}`,
-                      COMPANY.if && `IF : ${COMPANY.if}`,
-                    ]
-                      .filter(Boolean)
-                      .join(' – ') && (
-                      <>
-                        <br />
-                        {[
-                          COMPANY.rc && `RC : ${COMPANY.rc}`,
-                          COMPANY.ice && `ICE : ${COMPANY.ice}`,
-                          COMPANY.if && `IF : ${COMPANY.if}`,
-                        ]
-                          .filter(Boolean)
-                          .join(' – ')}
-                      </>
-                    )}
                   </p>
                   <div className="footer-copyright-wrap footer-oec-wrap">
                     <div className="footer-oec-badge">
